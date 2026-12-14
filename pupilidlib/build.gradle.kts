@@ -100,6 +100,7 @@ exportXCFramework(
     "PupilIdKMM",
     transitiveExports = false,
     additionalExports = arrayOf(
+        project(":vclib"),
         kmmresult(),
         libs.encoding.base16.get(),
         datetime(),
